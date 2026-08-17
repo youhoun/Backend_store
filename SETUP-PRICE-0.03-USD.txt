@@ -1,0 +1,11 @@
+Sabai Books — $0.03 USD price update
+
+1. Create a .env file by copying .env.example.
+2. Put your own Tola Saint secret key in TOLASAINT_API_KEY.
+3. Put your webhook secret in TOLASAINT_WEBHOOK_SECRET if you use webhooks.
+4. Start backend: npm.cmd start
+5. Check: http://localhost:3000/health
+6. Rebuild the Qt desktop app with build_mingw64_qt6111.bat.
+
+All paid lectures now use $0.03 USD. Free lectures remain free.
+The backend enforces 0.03 USD; the Qt UI displays $0.03.
